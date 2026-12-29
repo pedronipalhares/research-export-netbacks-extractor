@@ -4,7 +4,7 @@ Estimate grain export value after inland freight. Align customs weights, monthly
 
 **Trade and logistics** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
 
-> **Source check failed** · The offline suite passed. The live check did not produce a validated result. Review source availability and the parser before using this pipeline.
+> **TLS verification failed** · The portal’s certificate could not be verified. The client refused the connection. Check the official host before retrying.
 
 ## Data and method
 
