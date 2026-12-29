@@ -1,0 +1,6 @@
+{
+  "export_netbacks": {"ports": ["SANTOS", "PARANAGUA"], "formula": "monthly weighted FOB USD/t * monthly mean BRL/USD - route freight BRL/t"},
+  "livestock_feed_margins": {"feed_ingredients": [{"name": "corn", "dataset": "BR_CORN_PRICE", "date_column": "DATE", "price_column": "BR_CORN_PRICE", "price_unit_kg": 60, "kg_per_carcass_kg": [8, 10, 12]}], "formula": "cattle BRL/arroba / 15 - sum(feed BRL per price-unit / kg per price-unit * feed kg per carcass kg)"},
+  "ethanol_parity": {"efficiency_reference": 0.70},
+  "company_weather": {"heat_threshold_c": 35}
+}

@@ -1,0 +1,100 @@
+{
+  "name": "Research · Export netbacks",
+  "hosts": [
+    "api.bcb.gov.br",
+    "balanca.mdic.gov.br",
+    "portaldeinformacoes.conab.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_ptax",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "GLOBAL_CURNCY_BRL.csv"
+        ],
+        "assets": []
+      },
+      "required": [
+        "GLOBAL_CURNCY_BRL.csv"
+      ]
+    },
+    {
+      "name": "br_trade_exports_imports",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_EXPORTS_BEEF.csv",
+          "BR_EXPORTS_BEVERAGES.csv",
+          "BR_EXPORTS_CHICKEN.csv",
+          "BR_EXPORTS_CROP PROTECTION.csv",
+          "BR_EXPORTS_EGGS.csv",
+          "BR_EXPORTS_FERTILIZER.csv",
+          "BR_EXPORTS_FOOD BY PRODUCTS.csv",
+          "BR_EXPORTS_FUELS.csv",
+          "BR_EXPORTS_GRAINS.csv",
+          "BR_EXPORTS_PORK.csv",
+          "BR_EXPORTS_S&E.csv",
+          "BR_IMPORTS_BEEF.csv",
+          "BR_IMPORTS_BEVERAGES.csv",
+          "BR_IMPORTS_CHICKEN.csv",
+          "BR_IMPORTS_CROP PROTECTION.csv",
+          "BR_IMPORTS_EGGS.csv",
+          "BR_IMPORTS_FERTILIZER.csv",
+          "BR_IMPORTS_FOOD BY PRODUCTS.csv",
+          "BR_IMPORTS_FUELS.csv",
+          "BR_IMPORTS_GRAINS.csv",
+          "BR_IMPORTS_PORK.csv",
+          "BR_IMPORTS_S&E.csv",
+          "BR_exports_BEVERAGES INGREDIENTS.csv",
+          "BR_exports_E2G.csv",
+          "BR_exports_LUBES.csv",
+          "BR_exports_POULTRY.csv",
+          "BR_imports_BEVERAGES INGREDIENTS.csv",
+          "BR_imports_E2G.csv",
+          "BR_imports_LUBES.csv",
+          "BR_imports_POULTRY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    },
+    {
+      "name": "br_freight_prices",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_FREIGHT_PRICES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    },
+    {
+      "name": "research_indicators",
+      "args": [],
+      "env": {
+        "DATA_EXTRATOS_INDICATOR_FAMILY": "export_netbacks"
+      },
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "RESEARCH_EXPORT_NETBACKS.csv",
+          "RESEARCH_EXPORT_NETBACKS.csv.lineage.json"
+        ],
+        "assets": []
+      },
+      "required": [
+        "RESEARCH_EXPORT_NETBACKS.csv",
+        "RESEARCH_EXPORT_NETBACKS.csv.lineage.json"
+      ]
+    }
+  ]
+}
