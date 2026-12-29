@@ -4,7 +4,7 @@ Estimate grain export value after inland freight. Align customs weights, monthly
 
 **Trade and logistics** · Python 3.11 · [Portfolio index](https://github.com/pedronipalhares/equity-research-data)
 
-> **TLS verification failed** · The portal’s certificate could not be verified. The client refused the connection. Check the official host before retrying.
+> **Download verified** · The live run produced 34 local file(s) and passed the runner’s output checks. This confirms retrieval at test time. It does not establish that every historical period is complete.
 
 ## Data and method
 
