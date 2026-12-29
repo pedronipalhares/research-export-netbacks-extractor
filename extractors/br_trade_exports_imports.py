@@ -1203,7 +1203,7 @@ class BrazilTradeExtractor:
             sheet_df = df[df['SHEET'] == sheet].copy()
 
             # Create filename based on naming convention
-            filename = f"BR_{data_type}_{sheet.upper()}.csv"
+            filename = f"BR_{data_type.upper()}_{sheet.upper()}.csv"
             filepath = datasets_dir / filename
 
             # Normalize Date column to string format (YYYY-MM-DD) for consistent output

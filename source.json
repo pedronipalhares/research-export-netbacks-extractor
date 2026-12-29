@@ -51,18 +51,20 @@
           "BR_IMPORTS_GRAINS.csv",
           "BR_IMPORTS_PORK.csv",
           "BR_IMPORTS_S&E.csv",
-          "BR_exports_BEVERAGES INGREDIENTS.csv",
-          "BR_exports_E2G.csv",
-          "BR_exports_LUBES.csv",
-          "BR_exports_POULTRY.csv",
-          "BR_imports_BEVERAGES INGREDIENTS.csv",
-          "BR_imports_E2G.csv",
-          "BR_imports_LUBES.csv",
-          "BR_imports_POULTRY.csv"
+          "BR_EXPORTS_BEVERAGES INGREDIENTS.csv",
+          "BR_EXPORTS_E2G.csv",
+          "BR_EXPORTS_LUBES.csv",
+          "BR_EXPORTS_POULTRY.csv",
+          "BR_IMPORTS_BEVERAGES INGREDIENTS.csv",
+          "BR_IMPORTS_E2G.csv",
+          "BR_IMPORTS_LUBES.csv",
+          "BR_IMPORTS_POULTRY.csv"
         ],
         "assets": []
       },
-      "required": []
+      "required": [
+        "BR_EXPORTS_GRAINS.csv"
+      ]
     },
     {
       "name": "br_freight_prices",
